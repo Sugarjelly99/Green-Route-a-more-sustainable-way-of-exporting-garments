@@ -305,7 +305,7 @@ html, body, [class*="css"], .stApp, .stApp * { font-family: Inter, system-ui, sa
 .input-title { font-size: 16px; font-weight: 700; color: var(--text); margin: 14px 0 2px; }
 """
 st.markdown(f"<style>{VARS}{CSS}</style>", unsafe_allow_html=True)
-
+import fixes; fixes.apply()
 # Switching Light/Dark in the app menu doesn't rerun the app. This script reads the page's
 # background and writes the theme onto <html data-theme="light|dark">; the CSS above holds both
 # palettes, so colours change in the same instant as Streamlit's own theme. No rerun, no flicker.
