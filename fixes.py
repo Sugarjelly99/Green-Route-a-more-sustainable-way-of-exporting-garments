@@ -12,9 +12,9 @@ html[data-theme='light'] .st-key-hdr_row .hdr { color: #ffffff !important; }
 .card.held { transform: translate(var(--dx, 0px), -8px) scale(1.04); z-index: 5; cursor: grabbing;
              box-shadow: 0 12px 24px rgba(0,0,0,.18); transition: box-shadow .2s ease; }
 
-[data-testid="stSidebar"] [data-testid="stSelectbox"] > label + div {
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [role="group"] {
   background: var(--field) !important; border-radius: 10px; }
-[data-testid="stSidebar"] [data-testid="stSelectbox"] > label + div * {
+[data-testid="stSidebar"] [data-testid="stSelectbox"] [role="group"] * {
   background-color: transparent !important; color: var(--field-text) !important; }
 </style>"""
 
